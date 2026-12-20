@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<FrameworkReference Include="Microsoft.AspNetCore.App" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\WriteSphere.Common\WriteSphere.Common.csproj" />
+		<ProjectReference Include="..\WriteSphere.Store\WriteSphere.Store.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="CloudinaryDotNet" Version="1.29.3" />
+		<PackageReference Include="OpenAI" Version="2.14.0" />
+		<PackageReference Include="SendGrid" Version="9.29.3" />
+	</ItemGroup>
+
+</Project>

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="WriteSphere.Api/WriteSphere.Api.csproj" />
+  <Project Path="WriteSphere.Common/WriteSphere.Common.csproj" />
+  <Project Path="WriteSphere.Services/WriteSphere.Services.csproj" />
+  <Project Path="WriteSphere.Store/WriteSphere.Store.csproj" />
+</Solution>

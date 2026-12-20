@@ -1,0 +1,26 @@
+# Frontend dependencies and generated output
+/Frontend/node_modules/
+/Frontend/dist/
+/Frontend/dist-ssr/
+
+# .NET build output
+**/bin/
+**/obj/
+/WriteSphere.Api/.vs/
+TestResults/
+*.suo
+*.user
+*.csproj.user
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+/WriteSphere.Api/WriteSphere.Api/appsettings.json
+
+# IDE and OS files
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+**/appsettings.Development.json
